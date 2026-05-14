@@ -1,5 +1,3 @@
-# Tutorial Using Included Example Data
-
 The options for usage of ```fst-gl``` can be viewed by using the ```--help``` option
 ```bash
 fst-gl --help
@@ -126,3 +124,7 @@ chr1   9617  p2   50  18     0.348591  0.305304,0.692210,0.002486  true       23
 |converged | did the EM algorithm converge?   |
 |n_iter | number of iterations until convergence   |
 |starts | starting values for EM algorithm   |
+
+
+## Usage notes
+If program fails to converge, try increasing --max-iter to 500 or even 1000, this may be helpful in cases where sequencing depth is very low.
