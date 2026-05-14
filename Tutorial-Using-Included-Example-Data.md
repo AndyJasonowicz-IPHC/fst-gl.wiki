@@ -83,6 +83,7 @@ chr1   16535  0.387910   0.103612   0.003925   0.159566  true
 chr1   17748  0.049507   0.012100   0.012368   0.219931  true
 ```
 
+File description of _F<sub>ST</sub>_ output: 
 |Column | Description| 
 |---|---|
 |chrom | chromosome  |
@@ -111,7 +112,7 @@ chr1   9617  p0   50  15     0.467622  0.106766,0.851223,0.042011  true       32
 chr1   9617  p1   50  18     0.425115  0.272434,0.604902,0.122664  true       125     0.333333,0.333333,0.333333
 chr1   9617  p2   50  18     0.348591  0.305304,0.692210,0.002486  true       236     0.333333,0.333333,0.333333
 ```
-
+File description of allele and heterozygosity frequency output:
 |Column | Description| 
 |---|---|
 |chrom | chromosome  |
