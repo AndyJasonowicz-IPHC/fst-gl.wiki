@@ -83,7 +83,7 @@ chr1   16535  0.387910   0.103612   0.003925   0.159566  true
 chr1   17748  0.049507   0.012100   0.012368   0.219931  true
 ```
 <details>
-<summary>Click to expand table describing of  _F<sub>ST</sub>_ output</summary>
+<summary>Click to expand table describing columns of  _F<sub>ST</sub>_ output</summary>
 
 |Column | Description| 
 |---|---|
@@ -117,7 +117,7 @@ chr1   9617  p2   50  18     0.348591  0.305304,0.692210,0.002486  true       23
 ```
 
 <details>
-<summary>Click to expand table describing of allele and heterozygosity frequency output</summary>
+<summary>Click to expand table describing columns of allele and heterozygosity frequency output</summary>
 
 |Column | Description| 
 |---|---|
