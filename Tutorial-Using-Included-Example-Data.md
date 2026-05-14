@@ -47,7 +47,7 @@ ls example-data
 
 We include a BCF file (```allpops.bcf```) that consists of 50 individuals randomly sampled from 3 simulated populations with a symmetric migration rate of 0.05 among all populations. Sequence data were simulated to 0.5x depth and genotype likelihoods were estimated using [angsd](https://www.popgen.dk/angsd/index.php/ANGSD). 
 
-```fst-gl``` requires VCF/BCF files that contain Phred-scaled genotype likelihoods stored in the PL field. A tab delimited file that describes what population each individual belongs to is also required to be supplied by the ```--pop-file``` option. The first column of the pop file specifies the individual sample ID that is stores in the VCF file and the second is the population that individual belongs to.
+```fst-gl``` requires VCF/BCF files that contain Phred-scaled genotype likelihoods stored in the PL field. A tab delimited file that describes what population each individual belongs to is also required to be supplied using the ```--pop-file``` option. The first column of the pop file specifies the individual sample ID that is stored in the VCF file and the second is the population that individual belongs to.
 
 ```bash
 head -n 3 example-data/popfile.txt
