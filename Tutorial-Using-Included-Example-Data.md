@@ -62,7 +62,7 @@ p0_936  p0
 ```fst-gl``` outputs two separate output files. One contains the _F<sub>ST</sub>_ estimates and the other contains the allele and genotype frequency estimates for each population. By default, these files are named 'out-af.txt.gz' and 'out-fst.txt.gz', this can be changed by using  the ```--output``` option. If we run the command on the example data we can generate these outputs. Note we can provide the ```-v``` flag multiple times to see additional output that may be useful to us.
 ```bash
 mkdir test
-./bin/fst-gl -t 2 -vvv --output test/test-results --pop-file example-data/popfile.txt example-data/allpops.bcf
+./bin/fst-gl -t 2 -vvv --output test/test-results --pop-file example-data/example-popfile.txt example-data/allpops.bcf
 ```
 
 The fst output is shown here
@@ -72,15 +72,15 @@ zcat test/test-results-fst.txt.gz | head | column -t
 
 ```
 chrom  pos    fst        a          b          c         all_converged
-chr1   4905   -0.010161  -0.002154  0.015152   0.199020  true
-chr1   6714   0.144033   0.020136   0.020481   0.099184  true
-chr1   9617   0.009810   0.002391   -0.116669  0.358056  true
-chr1   10339  0.134766   0.018761   -0.010084  0.130537  true
-chr1   12816  0.292023   0.065551   -0.009672  0.168592  true
-chr1   13784  -0.000948  -0.000232  -0.013211  0.258208  true
-chr1   14320  -0.002548  -0.000594  0.057547   0.176088  true
-chr1   16535  0.387910   0.103612   0.003925   0.159566  true
-chr1   17748  0.049507   0.012100   0.012368   0.219931  true
+chr1   2182   0.130856   0.017734   0.021237   0.096553  true
+chr1   4326   0.161400   0.034293   0.023220   0.154960  true
+chr1   5143   0.135323   0.019332   0.003203   0.120322  true
+chr1   7729   0.447450   0.128511   0.015052   0.143645  true
+chr1   21726  0.481393   0.141329   -0.011702  0.163956  true
+chr1   26982  0.251965   0.055682   -0.027256  0.192566  true
+chr1   27301  0.120912   0.014001   0.004658   0.097135  true
+chr1   34790  0.419278   0.115286   -0.019269  0.178947  true
+chr1   42432  -0.007220  -0.001374  0.023514   0.168183  true
 ```
 <details>
 <summary>Click to expand table describing columns of  _F<sub>ST</sub>_ output</summary>
@@ -105,15 +105,15 @@ zcat test/test-results-af.txt.gz | head | column -t
 ```
 ```
 chrom  pos   pop  n   ngood  mleaf     mlegf                       converged  n_iter  starts
-chr1   4905  p0   50  22     0.318102  0.681154,0.001489,0.317357  true       105     0.333333,0.333333,0.333333
-chr1   4905  p1   50  19     0.301583  0.396922,0.602991,0.000087  true       66      0.333333,0.333333,0.333333
-chr1   4905  p2   50  17     0.295282  0.409898,0.589639,0.000463  true       83      0.333333,0.333333,0.333333
-chr1   6714  p0   50  24     0.290627  0.419259,0.580230,0.000512  true       82      0.333333,0.333333,0.333333
-chr1   6714  p1   50  11     0.181471  0.811181,0.014696,0.174123  true       562     0.333333,0.333333,0.333333
-chr1   6714  p2   50  21     0.000090  0.999820,0.000180,0.000000  true       29      0.333333,0.333333,0.333333
-chr1   9617  p0   50  15     0.467622  0.106766,0.851223,0.042011  true       327     0.333333,0.333333,0.333333
-chr1   9617  p1   50  18     0.425115  0.272434,0.604902,0.122664  true       125     0.333333,0.333333,0.333333
-chr1   9617  p2   50  18     0.348591  0.305304,0.692210,0.002486  true       236     0.333333,0.333333,0.333333
+chr1   2182  p0   43  43     0.269699  0.583611,0.293379,0.123010  true       8       0.333333,0.333333,0.333333
+chr1   2182  p1   42  42     0.187055  0.669980,0.285931,0.044089  true       9       0.333333,0.333333,0.333333
+chr1   2182  p2   44  44     0.000005  0.999991,0.000009,0.000000  true       8       0.333333,0.333333,0.333333
+chr1   4326  p0   46  46     0.424950  0.398814,0.352473,0.248714  true       6       0.333333,0.333333,0.333333
+chr1   4326  p1   49  49     0.345213  0.397011,0.515551,0.087438  true       21      0.333333,0.333333,0.333333
+chr1   4326  p2   48  48     0.061235  0.907896,0.061738,0.030366  true       11      0.333333,0.333333,0.333333
+chr1   5143  p0   47  47     0.253449  0.576870,0.339363,0.083768  true       16      0.333333,0.333333,0.333333
+chr1   5143  p1   41  41     0.233253  0.575463,0.382566,0.041970  true       17      0.333333,0.333333,0.333333
+chr1   5143  p2   49  49     0.000003  0.999995,0.000005,0.000000  true       8       0.333333,0.333333,0.333333
 ```
 
 <details>
