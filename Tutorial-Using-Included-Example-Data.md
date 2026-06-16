@@ -45,7 +45,7 @@ We have included a small example dataset in the ```example-data``` directory.
 ls example-data
 ```
 
-We include a BCF file (```allpops.bcf```) that consists of 50 individuals randomly sampled from 3 simulated populations with a symmetric migration rate of 0.05 among all populations. Sequence data were simulated to 0.5x depth and genotype likelihoods were estimated using [angsd](https://www.popgen.dk/angsd/index.php/ANGSD). 
+We include a BCF file (```allpops.bcf```) that consists of 50 individuals randomly sampled from 3 simulated populations with a symmetric migration rate of 0.05 among all populations. Sequence data were simulated to 2.5x depth and genotype likelihoods were estimated using [angsd](https://www.popgen.dk/angsd/index.php/ANGSD). 
 
 ```fst-gl``` requires VCF/BCF files that contain Phred-scaled genotype likelihoods stored in the PL field. A tab delimited file that describes what population each individual belongs to is also required to be supplied using the ```--pop-file``` option. The first column of the pop file specifies the individual sample ID that is stored in the VCF file and the second is the population that individual belongs to.
 
@@ -54,9 +54,9 @@ head -n 3 example-data/popfile.txt
 ```
 The file should be structured like this.
 ```
-p0_593  p0
-p0_869  p0
-p0_936  p0
+p0_20   p0
+p0_56   p0
+p0_68   p0
 ```
 
 ```fst-gl``` outputs two separate output files. One contains the _F<sub>ST</sub>_ estimates and the other contains the allele and genotype frequency estimates for each population. By default, these files are named 'out-af.txt.gz' and 'out-fst.txt.gz', this can be changed by using  the ```--output``` option. If we run the command on the example data we can generate these outputs. Note we can provide the ```-v``` flag multiple times to see additional output that may be useful to us.
